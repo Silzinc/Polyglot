@@ -3,6 +3,7 @@
   "name": "Polyglot",
   "description": "A WIP translation plugin. Currently supports DeepL's free API.",
   "version": "0.1.2",
+  "requires_dms": ">=2.0.0",
   "author": "Silzinc",
   "icon": "translate",
   "type": "widget",
