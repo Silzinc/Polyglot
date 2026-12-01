@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Controls
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 pragma ComponentBehavior: Bound
 
@@ -20,7 +21,7 @@ StyledRect {
   function onEditFinished() { }
   function onTextEdited() { }
 
-  DankFlickable {
+  DFlickable {
     anchors.fill: parent
     clip: true
 

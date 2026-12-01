@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "deepl-api.js" as DeeplAPI
 
 pragma ComponentBehavior: Bound
@@ -18,7 +19,7 @@ PluginComponent {
     Row {
       spacing: Theme.spacingS
 
-      DankIcon {
+      DIcon {
         name: "translate"
         size: root.iconSize
         color: Theme.primary
@@ -31,7 +32,7 @@ PluginComponent {
     Column {
       spacing: Theme.spacingXS
 
-      DankIcon {
+      DIcon {
         name: "translate"
         size: root.iconSize
         color: Theme.primary
@@ -139,7 +140,7 @@ PluginComponent {
             width: parent.width
             spacing: Theme.spacingM
 
-            DankDropdown {
+            DDropdown {
               id: sourceLanguage
               width: (parent.width - 2 * parent.spacing - swapLanguages.width) / 2
               currentValue: pluginData.sourceLanguage || "English"
@@ -151,7 +152,7 @@ PluginComponent {
               enableFuzzySearch: true
             }
 
-            DankActionButton {
+            DActionButton {
               id: swapLanguages
 
               onClicked: {
@@ -195,7 +196,7 @@ PluginComponent {
               anchors.bottomMargin: Theme.spacingS / 2
             }
 
-            DankDropdown {
+            DDropdown {
               id: targetLanguage
               width: (parent.width - 2 * parent.spacing - swapLanguages.width) / 2
               currentValue: pluginData.targetLanguage || "French"
